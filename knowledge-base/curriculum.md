@@ -29,5 +29,6 @@ Set up LCA projects and databases, define activities and run life cycle impact a
 A simple embodied GHG emissions estimator as a shareable web app.
 
 ## Supporting material
+- **Book: *Python Programming and Numerical Methods*** (Kong, Siauw & Bayen, 2020). Part 1 (chapters 1–13) covers the rest of Phase 1 plus a start on NumPy and Matplotlib. Reading plan and progress: `book-part1.md`. Part 2 (numerical methods) later.
 - **Python_LCA_Notes.docx:** living reference notes, rebuilt in full (Node.js + `docx`) at each milestone. Part 1 covers foundations, Part 2 the lesson exercises.
 - **Python Learn app:** concept library, quizzes and flashcards, and Lesson Mode with Pyodide (see `projects.md`).

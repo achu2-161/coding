@@ -15,6 +15,7 @@ Adrian's coding hub: a shared knowledge base and project tracker for learning Py
 | [`knowledge-base/conventions.md`](knowledge-base/conventions.md) | Terminology, style, and how I like to work |
 | [`knowledge-base/chats.md`](knowledge-base/chats.md) | Which Claude chat does what |
 | [`knowledge-base/progress-log.md`](knowledge-base/progress-log.md) | Dated log of sessions and milestones |
+| [`knowledge-base/book-part1.md`](knowledge-base/book-part1.md) | Reading guide and progress for Part 1 of the Python numerical methods book |
 | [`knowledge-base/phd-context.md`](knowledge-base/phd-context.md) | Which parts of the PhD repo matter here (read-only from this Project) |
 | [`knowledge-base/project-instructions.md`](knowledge-base/project-instructions.md) | The Project's custom instructions, kept in sync with claude.ai |
 
