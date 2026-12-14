@@ -43,4 +43,4 @@ Status key: ✅ comfortable · 🟡 practised but shaky · 📖 seen but not pra
 | Google Colab | Daily use | Main Python environment |
 
 ## Domain knowledge I bring (use it in examples)
-LCA lifecycle stages (A1–A3 through end of life) · embodied vs operational GHG emissions · U-values and heat transfer · thermal mass, admittance and decrement lag · RC thermal networks and EPW weather files · heat pumps · bio-based and geo-based materials
+LCA life cycle stages (A1–A3 through end of life) · embodied vs operational GHG emissions · U-values and heat transfer · thermal mass, admittance and decrement lag · RC thermal networks and EPW weather files · heat pumps · bio-based and geo-based materials

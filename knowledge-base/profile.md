@@ -5,12 +5,12 @@
 - **Role:** PhD student in building science. Also a teacher with about 10 years' experience across sustainability-focused subjects. Runs oral exams (ZARUP interviews) for students.
 
 ## Research
-- Residential retrofit materials and life-cycle assessment (LCA), with a focus on **bio-based and geo-based materials** for retrofit in Melbourne/Victoria.
+- Residential retrofit materials and life cycle assessment (LCA), with a focus on **bio-based and geo-based materials** for retrofit in Melbourne/Victoria.
 - The PhD sits where three things meet:
-  - life-cycle GHG emissions of retrofit (operational and embodied)
+  - life cycle GHG emissions of retrofit (operational and embodied)
   - whether bio-based materials can scale across the housing stock
   - occupant health, indoor environmental quality, and public health outcomes at scale
-- Also writing a **review paper** on the impacts of retrofit in residential buildings: operational and embodied GHG emissions, plus occupant health and wellbeing.
+- Also writing a **review paper** on the effects of retrofit in residential buildings: operational and embodied GHG emissions, plus occupant health and wellbeing.
 - **Upcoming:** PhD confirmation presentation, mid-February 2027.
 - **Long-term:** a data storytelling presentation towards the end of the PhD.
 

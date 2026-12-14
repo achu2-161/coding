@@ -4,6 +4,11 @@ Newest first. Each entry has the date, the chat it came from, what was done, and
 
 ---
 
+## 2026-12-14 · Project manager: PhD repo linked
+- Adrian added the PhD repo (`phd-context`) to the Project for context. Rule: **no chat in this Project updates it**.
+- Mapped the useful PhD files in `phd-context.md` (working-with-Claude zones, terminology, WP1 and the assembly engine, modelling taxonomy, Nested Phoenix OOP, data sources). Wrote the Project instructions. Aligned wording with the PhD rules (life cycle, effects, kg CO₂-e).
+- Added an Assembly engine coach role to `chats.md`.
+
 ## 2026-11-26 · Project manager: Daily Python
 - Adrian asked for a daily phone game to keep Python fresh during busy weeks. He chose a new, separate app (not Python Learn), wanted streaks, and asked for streak freezes.
 - Built Daily Python: 67 verified questions on Phase 1, spaced repetition, streaks with freezes, and backup by copy and paste.

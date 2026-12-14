@@ -2,7 +2,7 @@
 
 ## Why I'm learning to code
 1. **Analyse LCA data:** material inventories, emission factors, retrofit scenarios (Pandas/NumPy).
-2. **Visualise embodied GHG emissions:** material comparisons, lifecycle-stage breakdowns, housing stock scenarios.
+2. **Visualise embodied GHG emissions:** material comparisons, life cycle stage breakdowns, housing stock scenarios.
 3. **Build small estimation tools:** quick calculators and apps for embodied GHG emissions (Streamlit and HTML apps).
 4. **Tell data stories:** animated, scrollytelling-style presentations in the spirit of Halloran and ABC Story Lab.
 

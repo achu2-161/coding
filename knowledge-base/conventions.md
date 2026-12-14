@@ -3,9 +3,13 @@
 ## Terminology (required)
 - Say **"embodied greenhouse gas emissions"** or **"embodied GHG emissions"**. Never "embodied carbon". Carbon itself isn't the problem; greenhouse gases are.
 - Say **"greenhouse gas emissions"**. Avoid "carbon emissions" and "carbon-intensive". "Carbon footprint" is fine as a concept term.
-- Energy: say "energy use", "use energy" and "users of energy".
+- Energy: say "energy use", "use energy" and "users of energy", not "energy consumption".
+- Say "life cycle" (two words, also as an adjective: "life cycle stages"), never "lifecycle" or "life-cycle".
+- Say "effects", not "impacts", for environmental, embodied, operational and life cycle effects (keep "impact" only in fixed names, e.g. "climate change impact category").
+- Comparators to bio- and geo-based materials are "mineral and synthetic materials", not "conventional materials".
+- These follow the PhD repo's `rules/terminology.md`, which wins if the two ever differ.
 - Building heights (ABS/NSW definitions): low-rise 1–3 storeys, medium-rise 4–8, high-rise 9–19, super high-rise 20+ (optional).
-- Units: kg CO₂e and t CO₂e for GHG emissions.
+- Units: kg CO₂-e and t CO₂-e for GHG emissions, with Unicode sub/superscripts in text (CO₂, m², W/m²·K). Plain ASCII (`kgco2e`) is fine inside code names.
 - Spelling: Australian English (visualisation, colour, analyse).
 
 ## How I like to learn

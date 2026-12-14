@@ -29,7 +29,7 @@ A spinning wheel that picks oral exam questions (27 questions in 4 categories: G
 
 ## Research visualisation
 ### Embodied GHG emissions bubble story (proof of concept)
-A scrollytelling-style animation with about 16,500 bubbles (1 t CO₂e each), spring physics, and a red "hero" bubble that travels between scenes. It has five acts: total emissions, split by material (concrete, steel, timber, glasswool), split by lifecycle stage, embodied vs operational, and a timber substitution scenario.
+A scrollytelling-style animation with about 16,500 bubbles (1 t CO₂-e each), spring physics, and a red "hero" bubble that travels between scenes. It has five acts: total emissions, split by material (concrete, steel, timber, glasswool), split by life cycle stage, embodied vs operational, and a timber substitution scenario.
 - **Next:** replace the bubbles with **house icons** representing dwellings, and apply them to housing stock retrofit scenarios for the confirmation.
 
 ### Thermal simulation tools (HTML + Chart.js)

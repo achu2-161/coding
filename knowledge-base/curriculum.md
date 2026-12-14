@@ -14,16 +14,16 @@ Five phases. Every example is grounded in building science and LCA. Main environ
 - [x] Lesson 1: variables and types, f-strings, lists and loops with `zip()`, dictionaries as emission factor lookups, functions with docstrings
 - [ ] Exercise: `compare_materials` function (🔵 in progress, not finished; **pick up here next**)
 - [ ] Remaining foundations: `while` loops, list comprehensions, error handling, file I/O (CSV), modules
-- [ ] **Phase 1 capstone (suggested):** a small embodied GHG emissions calculator that reads material quantities and emission factors and prints a formatted lifecycle-stage table
+- [ ] **Phase 1 capstone (suggested):** a small embodied GHG emissions calculator that reads material quantities and emission factors and prints a formatted life cycle stage table
 
 ## Phase 2: Pandas / NumPy
-Load and clean an LCA dataset, group by material and lifecycle stage, run retrofit scenario comparisons.
+Load and clean an LCA dataset, group by material and life cycle stage, run retrofit scenario comparisons.
 
 ## Phase 3: Matplotlib / Plotly
-Material comparison bar charts, stacked lifecycle-stage breakdowns, figures fit for the confirmation presentation.
+Material comparison bar charts, stacked life cycle stage breakdowns, figures fit for the confirmation presentation.
 
 ## Phase 4: Brightway2
-Set up LCA projects and databases, define activities and run impact assessment.
+Set up LCA projects and databases, define activities and run life cycle impact assessment (the method's fixed name).
 
 ## Phase 5: Streamlit
 A simple embodied GHG emissions estimator as a shareable web app.
